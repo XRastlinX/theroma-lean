@@ -45,4 +45,7 @@ Main files must compile (rc 0). Every `ExpectedFail_*` file must be refused (rc 
 - Independent referee: Antigravity (Google Gemini).
 
 **Built:** 12 December 2026.
-**Licence:** none chosen yet.
+**Licence:**
+- Lean code (`*.lean`, `check.sh`): [MIT](LICENSE).
+- Writing (README, digest, specs, receipts, referee returns): [CC BY 4.0](LICENSE-DOCS).
+- Please credit Charles McClure.
