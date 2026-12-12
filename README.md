@@ -21,6 +21,7 @@ A proof covers only the exact statement checked, nothing wider.
 | `exhibits/01-first-exhibit` | 2 as duality; every later prime as a centre with equal arms; negative primes; infinity inside the one; the Metonic residue; the 132 master clock; "six around one"; one reading of Law II, refuted |
 | `exhibits/02-zero-one` | 0⁰ and 1¹ both equal one, but differently: the empty map versus the point held to itself |
 | `exhibits/03-grammar` | Map, territory and legend: a lattice on a toy circle with a field that turns with it. Lean refuses ill-typed sentences. |
+| `exhibits/04-geode` | 0⁰ and 1¹ in every dimension; the two real 62-corner solids; the fit test showing 62 corners and 120 kites cannot both hold |
 
 ## How each exhibit was checked
 Every exhibit was checked the same way:

@@ -1,5 +1,5 @@
 # Theroma Lean Digest v0.1
-*A source for the Theroma notebook. Written by Claude (Opus 5.5) on 2026-12-12 at 11:36 ET from three checked Lean receipts.*
+*A source for the Theroma notebook. Written by Claude (Opus 5.5) on 2026-12-12 at 11:36 ET from four checked Lean receipts (Part 4 added at 11:46 ET).*
 
 ## How to read this digest
 Charles McClure's Theroma began with a few simple questions:
@@ -91,10 +91,36 @@ These terms come from Charles's analogy: the lattice is the map, the manifold is
 
 ---
 
+## Part 4: The geode, in every dimension
+
+These come from Charles's "Super Geode & Torsion Navigation System" paper of 25 April 2026, which describes "120 kite planes and 62 spherical fields". Here the spheres are read as corners and the kites as four-sided faces. That reading is the builder's.
+
+**PROVED. One stays one in every dimension.** A d-dimensional grid with n points per side has nᵈ points. With one point per side, every dimension has exactly one point.
+
+**PROVED. Zero collapses, except at the centre.** With zero points per side, the grid is empty in every dimension from 1 up. In dimension 0 it holds exactly one point, the empty point. That is 0⁰ = 1, seen as the centre.
+
+**PROVED. 62 is the icosahedron in full.** 62 = 12 + 20 + 30: the icosahedron's corners, faces and edges. Also 6 + 10 + 15 = 31 axes, and 2 × 31 = 62: thirty-one above, thirty-one below.
+
+**PROVED (counts). Two real solids have 62 corners:**
+- one with 120 triangles and 180 edges (the disdyakis triacontahedron);
+- one with 60 kites and 120 edges (the deltoidal hexecontahedron).
+
+Both satisfy Euler's rule, corners − edges + faces = 2. Split each of the 60 kites down its middle and you get the 120-triangle solid exactly.
+
+**PROVED (fit test). 62 corners and 120 kites cannot both hold.** No ball-shaped solid has 62 corners and 120 four-sided faces. 120 such faces would force 240 edges and 122 corners. So the geode is either 60 kites on 62 corners, or 120 half-kites (triangles) on 62 corners.
+
+**PROVED. The compass.** 120 × 3 = 360.
+
+**NOT CHECKED YET:**
+- Euler's rule itself is assumed, not proved.
+- That these solids exist as real shapes, and their symmetry group, are known mathematics not formalised here.
+- The 67 Hz carrier and other physical claims in the paper are not mathematical claims.
+
+---
+
 ## Still waiting for Lean
 - **NOT CHECKED YET.** Prime polygons approaching the circle (needs real numbers).
 - **NOT CHECKED YET.** Which prime polygons a compass can draw exactly (Gauss–Wantzel).
-- **NOT CHECKED YET.** The Super Geode's 62 spheres and 120 kites. Two real solids have 62 corners; which one fits is an open question.
 
 **CHARLES'S READING. The master template.** "A master template we colour inside" is a worldview, not a theorem.
 
@@ -102,7 +128,7 @@ These terms come from Charles's analogy: the lattice is the map, the manifold is
 
 ## Sources
 Every claim above traces to a receipt, a referee return and a locked spec in this repository's `exhibits/` folders:
-- RECEIPT-v0.1.md, RECEIPT-ZERO-ONE-v0.1.md, RECEIPT-GRAMMAR-v0.1.md;
-- SPEC-v0.2.md, SPEC-ZERO-ONE-v0.1.md, SPEC-GRAMMAR-v0.1.md.
+- RECEIPT-v0.1.md, RECEIPT-ZERO-ONE-v0.1.md, RECEIPT-GRAMMAR-v0.1.md, RECEIPT-GEODE-v0.1.md;
+- SPEC-v0.2.md, SPEC-ZERO-ONE-v0.1.md, SPEC-GRAMMAR-v0.1.md, SPEC-GEODE-v0.1.md.
 
 Lean 4.36.0, core library only. Every proof uses only Lean's standard axioms.
